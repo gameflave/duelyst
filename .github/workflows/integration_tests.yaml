@@ -19,12 +19,12 @@ on:
 jobs:
   integration_tests:
     runs-on: ubuntu-latest
-    container: node:24-bookworm-slim
+    container: docker.io/library/node:24-bookworm-slim
     services:
       redis:
-        image: redis:6
+        image: docker.io/library/redis:6
       db:
-        image: postgres:13
+        image: docker.io/library/postgres:13
         env:
           POSTGRES_USER: duelyst
           POSTGRES_PASSWORD: duelyst

@@ -23,6 +23,7 @@ dump.rdb
 .vscode
 /.pgdata
 .yarn/install-state.gz
+.direnv/
 
 # OSX-specific artifacts
 .DS_Store

@@ -1,9 +1,9 @@
 services:
   redis:
-    image: redis:6
+    image: docker.io/library/redis:6
 
   db:
-    image: postgres:13
+    image: docker.io/library/postgres:13
     restart: always
     environment:
       POSTGRES_USER: duelyst

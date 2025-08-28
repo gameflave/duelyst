@@ -1,4 +1,4 @@
-FROM node:24-bookworm-slim
+FROM docker.io/library/node:24-bookworm-slim
 
 RUN apt update && apt -y install python3 make gcc g++
 
