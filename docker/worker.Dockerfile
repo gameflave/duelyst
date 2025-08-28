@@ -5,9 +5,8 @@ COPY package.json /duelyst/
 COPY .yarnrc.yml /duelyst/
 COPY yarn.lock /duelyst/
 COPY packages /duelyst/packages
+COPY .yarn /duelyst/
 RUN corepack enable
-RUN yarn set version berry
-RUN yarn install && yarn cache clean
 
 COPY version.json /duelyst/
 COPY app/*.coffee /duelyst/app/
