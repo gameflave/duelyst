@@ -7,8 +7,8 @@ COPY package.json /duelyst/
 COPY .yarnrc.yml /duelyst/
 COPY yarn.lock /duelyst/
 COPY packages /duelyst/packages
-COPY .yarn /duelyst/
-RUN corepack enable
+COPY .yarn/releases/ /duelyst/.yarn/releases
+RUN node .yarn/releases/yarn-4.9.4.cjs install
 
 COPY version.json /duelyst/
 COPY app/*.coffee /duelyst/app/

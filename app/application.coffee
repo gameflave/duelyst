@@ -3943,16 +3943,16 @@ App.setup = () ->
 #
 # ---- Application Start Sequence ---- #
 #
-App.getMinBrowserVersions()
-.then (supportedBrowsers) ->
-  if !App.isBrowserValid(userAgent.browser.name, userAgent.browser.major, supportedBrowsers)
-    return App.browserTestFailed(userAgent.browser.name, userAgent.browser.major, supportedBrowsers)
-
-  if !App.glTest()
-    return App.glTestFailed()
-
-  App.minVersionRef = new Firebase(process.env.FIREBASE_URL).child("system-status").child('minimum_version')
-
+# App.getMinBrowserVersions()
+# .then (supportedBrowsers) ->
+#   if !App.isBrowserValid(userAgent.browser.name, userAgent.browser.major, supportedBrowsers)
+#     return App.browserTestFailed(userAgent.browser.name, userAgent.browser.major, supportedBrowsers)
+#
+#   if !App.glTest()
+#     return App.glTestFailed()
+#
+#   App.minVersionRef = new Firebase(process.env.FIREBASE_URL).child("system-status").child('minimum_version')
+#
   # wrap App.setup() in _.once() just to be safe from double calling
   App.setupOnce = _.once(App.setup)
 
