@@ -36,7 +36,8 @@
             echo "Welcome to the OpenDuelyst LAN dev environment!"
             echo "Node version: $(node -v)"
             echo "Yarn version: $(yarn -v)"
-
+            yarn workspace focus
+            yarn tsc:chroma-js
           '';
         };
       }
